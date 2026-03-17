@@ -1,0 +1,9 @@
+cp2_web_password: "CambiarEstaClave!"
+cp2_container_name: "cp2-web"
+cp2_host_port: 443
+
+cp2_acr_login_server: "cp2acr.azurecr.io"
+cp2_acr_username: "cp2acr"
+cp2_acr_password: "aZwiFajHcJdOffAgG5oqGPTSvKVaTt0SVxHqqVsPUtD4xIBxgCvtJQQJ99CCACE1PydEqg7NAAACAZCRwYNq"
+
+cp2_image: "cp2acr.azurecr.io/web:casopractico2"

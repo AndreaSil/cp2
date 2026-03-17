@@ -1,0 +1,55 @@
+- name: CP2 - Podman web from ACR with TLS + basic auth
+  hosts: cp2_vm
+  become: true
+  vars_files:
+    - vars_vm.yml
+
+  tasks:
+
+    - name: Install Podman
+      ansible.builtin.apt:
+        name:
+          - podman
+        update_cache: true
+        state: present
+
+    - name: Login to ACR
+      containers.podman.podman_login:
+        registry: "{{ cp2_acr_login_server }}"
+        username: "{{ cp2_acr_username }}"
+        password: "{{ cp2_acr_password }}"
+
+    - name: Pull web image from ACR
+      containers.podman.podman_image:
+        name: "{{ cp2_image }}"
+
+    - name: Create systemd unit for cp2 web container
+      ansible.builtin.copy:
+        dest: "/etc/systemd/system/{{ cp2_container_name }}.service"
+        mode: "0644"
+        content: |
+          [Unit]
+          Description=CP2 Podman Web from ACR
+          After=network-online.target
+          Wants=network-online.target
+
+          [Service]
+          Restart=always
+          ExecStartPre=-/usr/bin/podman rm -f {{ cp2_container_name }}
+          ExecStart=/usr/bin/podman run --name {{ cp2_container_name }} --rm \
+            -p {{ cp2_host_port }}:443 \
+            {{ cp2_image }}
+          ExecStop=/usr/bin/podman stop -t 10 {{ cp2_container_name }}
+
+          [Install]
+          WantedBy=multi-user.target
+
+    - name: Reload systemd
+      ansible.builtin.systemd:
+        daemon_reload: true
+
+    - name: Enable and start service
+      ansible.builtin.systemd:
+        name: "{{ cp2_container_name }}"
+        enabled: true
+        state: started

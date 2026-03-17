@@ -1,0 +1,348 @@
+{
+  "version": 4,
+  "terraform_version": "1.14.5",
+  "serial": 94,
+  "lineage": "4a35babe-08c8-7786-9c96-0bcd8831a8e6",
+  "outputs": {
+    "ssh_private_key_pem": {
+      "value": "-----BEGIN RSA PRIVATE KEY-----\nMIIJJwIBAAKCAgEAwCz369xbQDmVqywAIEo1+jKe4joXAZNebOdiq16LsWFGFokF\n/SgQfOQT8tdW2rTzSOif0+TQB0x7g0ZHoD6BjnPMKpuvxkPmF6p1dP05+TdQcDul\n+YGbsZdAfwzf25h1AfLBsJh7UPQ7d/oxqHyyOuVLNIIcru34jDHwQusDmIltWsT5\nGyu0SgErSTcBJ1EWHxT5jT+CaOw51nJYdHq0XXcH0pm2DmU+M8M/V9AnQCB6F2dx\nqlfiGsbLk7lieLE7SVmbqpprtUmagN0tspKffpb/HIWSaz16O6GL/sva47Spf6Lm\nnrLBJ9ylms/ZuIZ9hW+MVnHCoIusMUBmeDBCu/XIJDF7rGwKCYUDx5VX+fFmVNJ3\n3RB3r+iqir+AfUdkhaoShiMntv09rU1aQ2jXkDMmhGOwMa7HwQofAtwCJgIbaduJ\ntaiH126Hd0ba1ZZTKMM4JCh6lYUxcZd7cKb2o4UtCPVtEzZ35X7UND9LxXDbXJxL\nVwAjmTaPT2YNKZs4i9Kum1LsR0zZJr/BAGEBXpYfp67mrNQ0yuqzIqSwnlzsVJDs\nXzhTnBJUCTuR+duAiko7L7OQa6uGXdlgxCL+aXDMKsbyvhwOZf4XpqwB7k53ZiRE\nM7Gq6v3CrYsfMJFDDLM70JQvRkEPYVKqk95DOND3kdi0J4FO26Em2rmshUECAwEA\nAQKCAgAqh8k2gcYQKK5e+5Xrj4DyplFTb9e3mY3EPFEx6/KuhwCj7B9PL5a2jSN9\nEvs9294bvJ/inTkM5HhRTTR82liB1k7Q/zOfhVde1XK5OXGjHgLHU+wfk/eJDhhQ\nBeFlEBCVJcyH8LcZ63Nd0hk7WJ15O1WxgTon3LKtFEBADxL0pzV0aTNYOAvmdOvH\ngEzZDrD+n/26rNuHrP//3b6FyMIyDS3GBg6skOt7OTLDlGWbY5ShqVsWf+yiUGyt\nfNG2NEMSsKoqz5IWxPtUmZ6LbretpG1BOq503V435EC/Ww5OZqU8gijX5mepEsPz\nxxxAIkOVTGKanwKb1U1+eOo0nzmlTSpTnRP8+KNLmQWmbX1cV0QsvLhOicqaL2XX\nnD6xU6x3omSarN40cFqmjCaNotlWZcG22m/z5X5xX/Q4PfDleoGwTq1DbkPhz7Ci\nXPl4U8bWaZ8XOT+WHAcjyqjkVOfA8q4E3ckQ4F+KDvdJoKzVjQexRuTle/fEWOWg\nMhFGGQv0Bu+C9slGhWWOrBmuV+Szb+LKtCxzJH1g0VAIDKMFk8S9j2uR0FaedWHO\nJgFJP7BnBpFY+rN33MB6bQhMeqKvSQH8XdhjuGQa7LBVEhbwdZrrKBln21MX2UX8\n47LagUwyigzZ+pRazZiTPYhgXLZA8oFQ224p4xub6ksjET8AoQKCAQEA0tdl+OPz\n4NSJi3M50mjuHXkMW08ZM+7qQji9hwJ8rrGtGFnvAKpiUpqq7JWEoaLJFnWboTQB\nKbH88L8q6dag8G/mfyG+2lJtewj55eYPoyr2ZmZ8OZQSa6uf9JeXZPQUACQkOE3b\n3H/Iu5vFOJSBH5h5cqI9ZKJclFmUyJ/T6TNxYmOtulXHlPcP35D3Qozk/8vYuV3H\nM1aMpYjjJ7DaMkaqLsHM6LBRI0YmQbGZErr9TLWwyUbpGZy4q+TIg7yN9efUPdV9\ng9wURSFhJQYLdE/K0E2BB2RBZL24Sf9fKMPYuUNfgMrsvoY6wTNysOk3g9q9zXLH\nSoHoPCvngh1qpwKCAQEA6VYc1lKi/9ZlWkQsRr/+VPoP09cXstwC5Y/BCllVIo0W\nJ1IhEEJI+OEEPBtpd5YLVC5/fZlypc19hrUgWD1APk38yeGAjonaALlVvjkpr/Wb\njN8yTjurIyxMu6iz4MpmYwXvr3Y4dKYsCfBo9Icl7Q5j0rZLuBOEWk2SqPrRELsG\nDfQOGkcwz0AzFkMOCIPOprz1YmqxFaIjdv6XqEtFPzjGaMhp/9nRbdlwLo4R+eGI\nEQA1ayBf+LO4bNYLGkJjZI89Q2ri0oQoejXsPp4VLmSXvqHWBgFq06gUSgZKxN29\nrgOqskYts+WfnLKc6//Ra5KIIm4LC+tTlx+1k03V1wKCAQAgVrFpT21kmrTOEspX\nn4iGNL7UcnlnIcoEhjdrsdH16YKnLYQfEgMqsFZvGy/Qqus06q0IOLXE82vccTXf\nz++3cTJlZYOkcOgh6uqJfJQBbuGEK0v6eN+qbBSIq4epEFbQ/rofeLG0TFU5kVba\nqsxzUCuwjXnlKZIRnvvXGcyjBCTr9mX7IpUOICbrH40NRBcLtPR02hFnqmrAKRLO\nT63n8DbCHS+UsRaA1o2fneHgoZWgYm3PMXUnXIZmtxyaOB1+DiTbpxctVmA1ij0g\nNKElIef1sy2LOLFfBkpx7x1lX0Sqhc7sLjPJtUTlxUJeKCc/rhlWnbg7kVlRgVps\n9p4ZAoIBADskM2zzRxM3YTsO2nYYRbt+IjLcaspPz4Al/pTD7bszLXFL9MttMZe7\nWNpvTD0eT8LHglLwaMmzmuRg1lDnPXhNRgxZVr9KG3Jhh2UOkg1iYEnFbLe9kfP5\nT32lFeqdAnSI1aaQfWC7mZ/vSnroImnCYvTOdcSzVbGZxdmEsSbfcHpq6IQqlSmC\nqTA0UMNBvUgvzrZiOn40OW74urHSWjvbBRcb7RoHOHjySufR5KaETnuYpPGBJDIi\nQ1V6rxe5yf17/NgwqEsZajUHo9h/MvkuT/Pmixu8kjoReQsGKz9YwLHxhftnpD/b\nrKgH8ZQzo/3zBwRLBgvAWtCMHfa3HMMCggEAAtTN4Cg0vxWz9rd4NRKl4J3PH7c3\ns9QQzrG0lVpAyZlXI6i2ORhDQxH0wY3IxKF4VqUwWLCAs3Q6UC5t0u2iMHlpYr5e\nmHebRv1NSDhADxFiRwGuTfmxEnUa4cH3HHlh+DnU03zLEzBxS4fuHjG7poiK8MIK\nUPYiXqokBSHKpq5Hcyt/+nsMgRogujkWTTIP8tFexYoaiBlKLiLoz9kMJc1tmU9/\nxJ+PVxiCkAD/nz051NpDFPkafRd8u5iUy7nbGUwlSqbS5VS58SNnxNF1kuxuIk0u\nJdRF7bnQv3/C+RYGzpstZLyxOLZJ9/A86pUK6WzafzGznK4XeK1iHxT9Qg==\n-----END RSA PRIVATE KEY-----\n",
+      "type": "string",
+      "sensitive": true
+    },
+    "vm_public_ip": {
+      "value": null,
+      "type": "string"
+    }
+  },
+  "resources": [
+    {
+      "mode": "managed",
+      "type": "azurerm_network_interface",
+      "name": "nic",
+      "provider": "provider[\"registry.terraform.io/hashicorp/azurerm\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "accelerated_networking_enabled": false,
+            "applied_dns_servers": [],
+            "auxiliary_mode": "",
+            "auxiliary_sku": "",
+            "dns_servers": [],
+            "edge_zone": "",
+            "id": "/subscriptions/a661be30-cf25-47c2-a1fe-9472c6621cf1/resourceGroups/cp2-rg/providers/Microsoft.Network/networkInterfaces/cp2-nic-8c76",
+            "internal_dns_name_label": "",
+            "internal_domain_name_suffix": "ba03y0xnnzqe3azjr3w5kvzhcd.wawx.internal.cloudapp.net",
+            "ip_configuration": [
+              {
+                "gateway_load_balancer_frontend_ip_configuration_id": "",
+                "name": "ipconfig1",
+                "primary": true,
+                "private_ip_address": "10.0.1.4",
+                "private_ip_address_allocation": "Dynamic",
+                "private_ip_address_version": "IPv4",
+                "public_ip_address_id": "/subscriptions/a661be30-cf25-47c2-a1fe-9472c6621cf1/resourceGroups/cp2-rg/providers/Microsoft.Network/publicIPAddresses/cp2-pip-8c76",
+                "subnet_id": "/subscriptions/a661be30-cf25-47c2-a1fe-9472c6621cf1/resourceGroups/cp2-rg/providers/Microsoft.Network/virtualNetworks/cp2-vnet/subnets/cp2-subnet"
+              }
+            ],
+            "ip_forwarding_enabled": false,
+            "location": "polandcentral",
+            "mac_address": "",
+            "name": "cp2-nic-8c76",
+            "private_ip_address": "10.0.1.4",
+            "private_ip_addresses": [
+              "10.0.1.4"
+            ],
+            "resource_group_name": "cp2-rg",
+            "tags": {
+              "environment": "casopractico2"
+            },
+            "timeouts": null,
+            "virtual_machine_id": ""
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "identity": {
+            "name": "cp2-nic-8c76",
+            "resource_group_name": "cp2-rg",
+            "subscription_id": "a661be30-cf25-47c2-a1fe-9472c6621cf1"
+          },
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxODAwMDAwMDAwMDAwLCJkZWxldGUiOjE4MDAwMDAwMDAwMDAsInJlYWQiOjMwMDAwMDAwMDAwMCwidXBkYXRlIjoxODAwMDAwMDAwMDAwfX0=",
+          "dependencies": [
+            "azurerm_public_ip.pip",
+            "azurerm_resource_group.rg",
+            "azurerm_subnet.subnet",
+            "azurerm_virtual_network.vnet",
+            "random_id.suffix"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "azurerm_network_security_group",
+      "name": "nsg",
+      "provider": "provider[\"registry.terraform.io/hashicorp/azurerm\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "id": "/subscriptions/a661be30-cf25-47c2-a1fe-9472c6621cf1/resourceGroups/cp2-rg/providers/Microsoft.Network/networkSecurityGroups/cp2-nsg",
+            "location": "polandcentral",
+            "name": "cp2-nsg",
+            "resource_group_name": "cp2-rg",
+            "security_rule": [
+              {
+                "access": "Allow",
+                "description": "",
+                "destination_address_prefix": "*",
+                "destination_address_prefixes": [],
+                "destination_application_security_group_ids": [],
+                "destination_port_range": "22",
+                "destination_port_ranges": [],
+                "direction": "Inbound",
+                "name": "allow-ssh",
+                "priority": 100,
+                "protocol": "Tcp",
+                "source_address_prefix": "*",
+                "source_address_prefixes": [],
+                "source_application_security_group_ids": [],
+                "source_port_range": "*",
+                "source_port_ranges": []
+              },
+              {
+                "access": "Allow",
+                "description": "",
+                "destination_address_prefix": "*",
+                "destination_address_prefixes": [],
+                "destination_application_security_group_ids": [],
+                "destination_port_range": "443",
+                "destination_port_ranges": [],
+                "direction": "Inbound",
+                "name": "allow-https",
+                "priority": 110,
+                "protocol": "Tcp",
+                "source_address_prefix": "*",
+                "source_address_prefixes": [],
+                "source_application_security_group_ids": [],
+                "source_port_range": "*",
+                "source_port_ranges": []
+              }
+            ],
+            "tags": {
+              "environment": "casopractico2"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "identity": {
+            "name": "cp2-nsg",
+            "resource_group_name": "cp2-rg",
+            "subscription_id": "a661be30-cf25-47c2-a1fe-9472c6621cf1"
+          },
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxODAwMDAwMDAwMDAwLCJkZWxldGUiOjE4MDAwMDAwMDAwMDAsInJlYWQiOjMwMDAwMDAwMDAwMCwidXBkYXRlIjoxODAwMDAwMDAwMDAwfSwic2NoZW1hX3ZlcnNpb24iOiIwIn0=",
+          "dependencies": [
+            "azurerm_resource_group.rg"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "azurerm_resource_group",
+      "name": "rg",
+      "provider": "provider[\"registry.terraform.io/hashicorp/azurerm\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "id": "/subscriptions/a661be30-cf25-47c2-a1fe-9472c6621cf1/resourceGroups/cp2-rg",
+            "location": "polandcentral",
+            "managed_by": "",
+            "name": "cp2-rg",
+            "tags": {
+              "environment": "casopractico2"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "identity": {
+            "name": "cp2-rg",
+            "subscription_id": "a661be30-cf25-47c2-a1fe-9472c6621cf1"
+          },
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo1NDAwMDAwMDAwMDAwLCJkZWxldGUiOjU0MDAwMDAwMDAwMDAsInJlYWQiOjMwMDAwMDAwMDAwMCwidXBkYXRlIjo1NDAwMDAwMDAwMDAwfX0="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "azurerm_subnet",
+      "name": "subnet",
+      "provider": "provider[\"registry.terraform.io/hashicorp/azurerm\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "address_prefixes": [
+              "10.0.1.0/24"
+            ],
+            "default_outbound_access_enabled": true,
+            "delegation": [],
+            "id": "/subscriptions/a661be30-cf25-47c2-a1fe-9472c6621cf1/resourceGroups/cp2-rg/providers/Microsoft.Network/virtualNetworks/cp2-vnet/subnets/cp2-subnet",
+            "ip_address_pool": [],
+            "name": "cp2-subnet",
+            "private_endpoint_network_policies": "Disabled",
+            "private_link_service_network_policies_enabled": true,
+            "resource_group_name": "cp2-rg",
+            "service_endpoint_policy_ids": [],
+            "service_endpoints": [],
+            "sharing_scope": "",
+            "timeouts": null,
+            "virtual_network_name": "cp2-vnet"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "identity": {
+            "name": "cp2-subnet",
+            "resource_group_name": "cp2-rg",
+            "subscription_id": "a661be30-cf25-47c2-a1fe-9472c6621cf1",
+            "virtual_network_name": "cp2-vnet"
+          },
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxODAwMDAwMDAwMDAwLCJkZWxldGUiOjE4MDAwMDAwMDAwMDAsInJlYWQiOjMwMDAwMDAwMDAwMCwidXBkYXRlIjoxODAwMDAwMDAwMDAwfSwic2NoZW1hX3ZlcnNpb24iOiIwIn0="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "azurerm_virtual_network",
+      "name": "vnet",
+      "provider": "provider[\"registry.terraform.io/hashicorp/azurerm\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "address_space": [
+              "10.0.0.0/16"
+            ],
+            "bgp_community": "",
+            "ddos_protection_plan": [],
+            "dns_servers": [],
+            "edge_zone": "",
+            "encryption": [],
+            "flow_timeout_in_minutes": 0,
+            "guid": "6adc3508-6eed-4e60-8329-8f6df5572713",
+            "id": "/subscriptions/a661be30-cf25-47c2-a1fe-9472c6621cf1/resourceGroups/cp2-rg/providers/Microsoft.Network/virtualNetworks/cp2-vnet",
+            "ip_address_pool": [],
+            "location": "polandcentral",
+            "name": "cp2-vnet",
+            "private_endpoint_vnet_policies": "Disabled",
+            "resource_group_name": "cp2-rg",
+            "subnet": [
+              {
+                "address_prefixes": [
+                  "10.0.1.0/24"
+                ],
+                "default_outbound_access_enabled": true,
+                "delegation": [],
+                "id": "/subscriptions/a661be30-cf25-47c2-a1fe-9472c6621cf1/resourceGroups/cp2-rg/providers/Microsoft.Network/virtualNetworks/cp2-vnet/subnets/cp2-subnet",
+                "name": "cp2-subnet",
+                "private_endpoint_network_policies": "Disabled",
+                "private_link_service_network_policies_enabled": true,
+                "route_table_id": "",
+                "security_group": "",
+                "service_endpoint_policy_ids": [],
+                "service_endpoints": []
+              }
+            ],
+            "tags": {
+              "environment": "casopractico2"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "identity": {
+            "name": "cp2-vnet",
+            "resource_group_name": "cp2-rg",
+            "subscription_id": "a661be30-cf25-47c2-a1fe-9472c6621cf1"
+          },
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxODAwMDAwMDAwMDAwLCJkZWxldGUiOjE4MDAwMDAwMDAwMDAsInJlYWQiOjMwMDAwMDAwMDAwMCwidXBkYXRlIjoxODAwMDAwMDAwMDAwfSwic2NoZW1hX3ZlcnNpb24iOiIwIn0=",
+          "dependencies": [
+            "azurerm_resource_group.rg"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "random_id",
+      "name": "suffix",
+      "provider": "provider[\"registry.terraform.io/hashicorp/random\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "b64_std": "jHY=",
+            "b64_url": "jHY",
+            "byte_length": 2,
+            "dec": "35958",
+            "hex": "8c76",
+            "id": "jHY",
+            "keepers": null,
+            "prefix": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "tls_private_key",
+      "name": "ssh",
+      "provider": "provider[\"registry.terraform.io/hashicorp/tls\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "algorithm": "RSA",
+            "ecdsa_curve": "P224",
+            "id": "f7636050ce6ba4ba194a8c71d6f3c916d0a59447",
+            "private_key_openssh": "-----BEGIN OPENSSH PRIVATE KEY-----\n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\n-----END OPENSSH PRIVATE KEY-----\n",
+            "private_key_pem": "-----BEGIN RSA PRIVATE KEY-----\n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\n-----END RSA PRIVATE KEY-----\n",
+            "private_key_pem_pkcs8": "-----BEGIN PRIVATE KEY-----\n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\n8DzqlQrpbNp/MbOcrhd4rWIfFP1C\n-----END PRIVATE KEY-----\n",
+            "public_key_fingerprint_md5": "4f:46:c3:4b:ee:ac:33:11:d2:b9:a8:7b:e5:99:fc:19",
+            "public_key_fingerprint_sha256": "SHA256:9RuAgM27PbjyAyy1dQjD97G6jdhTrxxiC2NwEk2ICFg",
+            "public_key_openssh": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDALPfr3FtAOZWrLAAgSjX6Mp7iOhcBk15s52KrXouxYUYWiQX9KBB85BPy11batPNI6J/T5NAHTHuDRkegPoGOc8wqm6/GQ+YXqnV0/Tn5N1BwO6X5gZuxl0B/DN/bmHUB8sGwmHtQ9Dt3+jGofLI65Us0ghyu7fiMMfBC6wOYiW1axPkbK7RKAStJNwEnURYfFPmNP4Jo7DnWclh0erRddwfSmbYOZT4zwz9X0CdAIHoXZ3GqV+IaxsuTuWJ4sTtJWZuqmmu1SZqA3S2ykp9+lv8chZJrPXo7oYv+y9rjtKl/ouaessEn3KWaz9m4hn2Fb4xWccKgi6wxQGZ4MEK79cgkMXusbAoJhQPHlVf58WZU0nfdEHev6KqKv4B9R2SFqhKGIye2/T2tTVpDaNeQMyaEY7AxrsfBCh8C3AImAhtp24m1qIfXbod3RtrVllMowzgkKHqVhTFxl3twpvajhS0I9W0TNnflftQ0P0vFcNtcnEtXACOZNo9PZg0pmziL0q6bUuxHTNkmv8EAYQFelh+nruas1DTK6rMipLCeXOxUkOxfOFOcElQJO5H524CKSjsvs5Brq4Zd2WDEIv5pcMwqxvK+HA5l/hemrAHuTndmJEQzsarq/cKtix8wkUMMszvQlC9GQQ9hUqqT3kM40PeR2LQngU7boSbauayFQQ==\n",
+            "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAwCz369xbQDmVqywAIEo1\n+jKe4joXAZNebOdiq16LsWFGFokF/SgQfOQT8tdW2rTzSOif0+TQB0x7g0ZHoD6B\njnPMKpuvxkPmF6p1dP05+TdQcDul+YGbsZdAfwzf25h1AfLBsJh7UPQ7d/oxqHyy\nOuVLNIIcru34jDHwQusDmIltWsT5Gyu0SgErSTcBJ1EWHxT5jT+CaOw51nJYdHq0\nXXcH0pm2DmU+M8M/V9AnQCB6F2dxqlfiGsbLk7lieLE7SVmbqpprtUmagN0tspKf\nfpb/HIWSaz16O6GL/sva47Spf6LmnrLBJ9ylms/ZuIZ9hW+MVnHCoIusMUBmeDBC\nu/XIJDF7rGwKCYUDx5VX+fFmVNJ33RB3r+iqir+AfUdkhaoShiMntv09rU1aQ2jX\nkDMmhGOwMa7HwQofAtwCJgIbaduJtaiH126Hd0ba1ZZTKMM4JCh6lYUxcZd7cKb2\no4UtCPVtEzZ35X7UND9LxXDbXJxLVwAjmTaPT2YNKZs4i9Kum1LsR0zZJr/BAGEB\nXpYfp67mrNQ0yuqzIqSwnlzsVJDsXzhTnBJUCTuR+duAiko7L7OQa6uGXdlgxCL+\naXDMKsbyvhwOZf4XpqwB7k53ZiREM7Gq6v3CrYsfMJFDDLM70JQvRkEPYVKqk95D\nOND3kdi0J4FO26Em2rmshUECAwEAAQ==\n-----END PUBLIC KEY-----\n",
+            "rsa_bits": 4096
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "private_key_openssh"
+              }
+            ],
+            [
+              {
+                "type": "get_attr",
+                "value": "private_key_pem"
+              }
+            ],
+            [
+              {
+                "type": "get_attr",
+                "value": "private_key_pem_pkcs8"
+              }
+            ]
+          ],
+          "identity_schema_version": 0
+        }
+      ]
+    }
+  ],
+  "check_results": null
+}
